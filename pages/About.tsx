@@ -32,10 +32,11 @@ const About: React.FC = () => {
             <div className="flex-shrink-0">
               <div className="w-48 h-48 sm:w-56 sm:h-56 rounded-full p-1 bg-gradient-to-tr from-royal-500 to-indigo-500">
                 <img
-                  src="/public/profile.jpg"
+                  src="/profile.jpg"
                   alt="Sk Hamim Ishthiaque Pranto"
                   className="w-full h-full rounded-full object-cover border-4 border-white shadow-inner bg-slate-100"
                   onError={(e) => {
+                    // This fallback handles cases where the local file isn't found
                     e.currentTarget.src = "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?fit=crop&w=400&h=400&q=80";
                   }}
                 />
